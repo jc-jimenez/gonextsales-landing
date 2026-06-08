@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "modules": "Módulos",
+    "pricing": "Precios",
+    "beta": "Beta",
+    "cta": "Empezar gratis →"
+  },
+  "hero": {
+    "badge": "Beta pública — Sé de los primeros",
+    "headline1": "El sistema operativo",
+    "headline2": "de ventas",
+    "headlineAccent": "con IA",
+    "subheadlinePre": "Lanza campañas en",
+    "subheadlinePost": "con IA en menos de 2 minutos. Sin agencia. Sin código. Para PyMEs y emprendedores en LATAM y EE.UU.",
+    "platforms": "Meta, TikTok y WhatsApp",
+    "ctaPrimary": "Empezar gratis — sin tarjeta",
+    "ctaSecondary": "Ver cómo funciona",
+    "stat1Value": "2 min",
+    "stat1Label": "para lanzar tu primera campaña",
+    "stat2Value": "5 módulos",
+    "stat2Label": "en un solo sistema",
+    "stat3Value": "100%",
+    "stat3Label": "dark mode premium ✦"
+  },
+  "modules": {
+    "badge": "5 módulos · 1 sistema",
+    "headline": "Todo lo que necesitas para vender,",
+    "headlineAccent": "en un solo lugar",
+    "subheadline": "Cada módulo funciona de forma independiente o como parte del ecosistema GNOS completo.",
+    "ads": {
+      "subtitle": "Campañas con IA",
+      "desc": "Crea, lanza y optimiza anuncios en Meta, TikTok, Google y WhatsApp desde un solo lugar. La IA escribe los copies, genera las imágenes y ajusta el presupuesto automáticamente.",
+      "f1": "Copy generado por IA",
+      "f2": "Meta + TikTok + Google",
+      "f3": "Optimización automática de presupuesto"
+    },
+    "flow": {
+      "subtitle": "Funnels y Landing Pages",
+      "desc": "Construye funnels de ventas completos sin código: landing pages, checkouts, upsells y thank-you pages. Todo conectado en minutos.",
+      "f1": "Constructor visual drag & drop",
+      "f2": "Checkouts integrados",
+      "f3": "A/B testing automático"
+    },
+    "crm": {
+      "subtitle": "CRM Inteligente",
+      "desc": "Gestiona todos tus contactos y oportunidades en un pipeline visual. La IA sugiere el siguiente paso para cerrar cada venta y automatiza los seguimientos.",
+      "f1": "Pipeline visual Kanban",
+      "f2": "Seguimientos automáticos",
+      "f3": "Scoring de leads con IA"
+    },
+    "chat": {
+      "subtitle": "WhatsApp con IA",
+      "desc": "Atiende a tus clientes en WhatsApp 24/7 con un chatbot inteligente. Envía broadcasts masivos, automatiza respuestas y convierte conversaciones en ventas.",
+      "f1": "Chatbot IA 24/7",
+      "f2": "Broadcasts masivos",
+      "f3": "Integración WhatsApp Business"
+    },
+    "intel": {
+      "subtitle": "Business Intelligence",
+      "desc": "Dashboard unificado con todas tus métricas de ventas y marketing. Predicciones de IA, reportes automáticos y alertas inteligentes para tomar mejores decisiones.",
+      "f1": "Dashboard unificado",
+      "f2": "Predicciones IA",
+      "f3": "Reportes automáticos"
+    }
+  },
+  "pricing": {
+    "badge": "Precios transparentes",
+    "headline": "Empieza gratis,",
+    "headlineAccent": "escala cuando quieras",
+    "subheadline": "Sin contrato. Sin sorpresas. Cancela cuando quieras.",
+    "popular": "MÁS POPULAR",
+    "creditsNote": "⚡ Los créditos GNOS son el combustible de cada módulo IA. Puedes comprar créditos adicionales desde",
+    "creditsPrice": "$9 USD / 500 créditos",
+    "plans": {
+      "free":         { "name": "FREE",         "period": "para siempre", "desc": "Para empezar a explorar el sistema.", "cta": "Crear cuenta gratis",   "credits": "50 créditos al mes" },
+      "emprendedor":  { "name": "EMPRENDEDOR",   "period": "/ mes USD",   "desc": "Para emprendedores que ya venden.",   "cta": "Empezar ahora",         "credits": "500 créditos al mes" },
+      "pyme":         { "name": "PYME",          "period": "/ mes USD",   "desc": "Para negocios en crecimiento.",       "cta": "Elegir PYME",           "credits": "2,000 créditos al mes" },
+      "corporativo":  { "name": "CORPORATIVO",   "period": "/ mes USD",   "desc": "Para empresas y equipos.",           "cta": "Hablar con ventas",     "credits": "10,000 créditos al mes" }
+    },
+    "features": {
+      "free":        ["1 campaña activa", "GNOS·ADS básico", "GNOS·CRM hasta 100 contactos", "50 créditos GNOS/mes", "Soporte por email"],
+      "emprendedor": ["5 campañas activas", "GNOS·ADS + GNOS·FLOW", "GNOS·CRM hasta 1,000 contactos", "GNOS·CHAT 500 mensajes/mes", "500 créditos GNOS/mes", "Soporte prioritario"],
+      "pyme":        ["Campañas ilimitadas", "5 módulos GNOS completos", "CRM ilimitado", "WhatsApp 5,000 mensajes/mes", "2,000 créditos GNOS/mes", "Reportes automáticos", "Soporte 24/7"],
+      "corporativo": ["Todo en PYME", "Usuarios ilimitados", "White-label disponible", "API acceso completo", "10,000 créditos GNOS/mes", "Manager de cuenta dedicado", "SLA 99.9% uptime"]
+    }
+  },
+  "waitlist": {
+    "badge": "Acceso beta gratuito — plazas limitadas",
+    "headline": "Únete a la lista de espera",
+    "subheadlinePre": "Sé de los primeros en usar GoNextSales OS. Los primeros",
+    "subheadlineMid": "registros obtienen",
+    "subheadlinePost": ".",
+    "count": "500",
+    "offer": "6 meses de plan PYME gratis",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@email.com",
+    "submitBtn": "Quiero mi acceso →",
+    "loadingBtn": "Registrando...",
+    "successTitle": "¡Estás dentro!",
+    "trust1": "Datos seguros",
+    "trust2": "50 créditos gratis",
+    "trust3": "Sin tarjeta",
+    "trust4": "LATAM + EE.UU."
+  },
+  "footer": {
+    "tagline": "El sistema operativo de ventas con IA para PyMEs y emprendedores. Scale smarter. Sell faster.",
+    "product": "PRODUCTO",
+    "company": "EMPRESA",
+    "legal": "LEGAL",
+    "companyLinks": ["Sobre nosotros", "Blog", "Casos de éxito", "Contacto"],
+    "legalLinks": ["Privacidad", "Términos", "Cookies"],
+    "copyright": "© 2026 GoNextSales OS. Todos los derechos reservados."
+  }
+}
