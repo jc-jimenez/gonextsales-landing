@@ -157,6 +157,27 @@ export default function Navbar() {
               )}
             </div>
 
+            {/* Portal link — desktop */}
+            <a href={`/${locale}/portal`} className="nav-cta-desktop" style={{
+              padding: "9px 16px", fontSize: 13, fontWeight: 600,
+              color: "#F0F0FF", textDecoration: "none",
+              background: "rgba(16,185,129,0.08)",
+              border: "1px solid rgba(16,185,129,0.25)",
+              borderRadius: 8, transition: "all 0.2s",
+              display: "inline-flex", alignItems: "center", gap: 6,
+            }}
+              onMouseEnter={(e) => {
+                (e.currentTarget as HTMLAnchorElement).style.background = "rgba(16,185,129,0.15)";
+                (e.currentTarget as HTMLAnchorElement).style.borderColor = "rgba(16,185,129,0.5)";
+              }}
+              onMouseLeave={(e) => {
+                (e.currentTarget as HTMLAnchorElement).style.background = "rgba(16,185,129,0.08)";
+                (e.currentTarget as HTMLAnchorElement).style.borderColor = "rgba(16,185,129,0.25)";
+              }}
+            >
+              ⬡ Portal
+            </a>
+
             {/* CTA — desktop */}
             <a href="#waitlist" className="btn-primary nav-cta-desktop" style={{ padding: "9px 18px", fontSize: 13 }}>
               {t("cta")}
@@ -208,6 +229,15 @@ export default function Navbar() {
                 }}
               >{l.label}</a>
             ))}
+            <a href={`/${locale}/portal`}
+              onClick={() => setMenuOpen(false)}
+              style={{
+                color: "#10b981", fontSize: 16, fontWeight: 600,
+                textDecoration: "none", padding: "10px 0",
+                borderBottom: "1px solid #1E1E35",
+                display: "flex", alignItems: "center", gap: 8,
+              }}
+            >⬡ Portal — Acceder a los sistemas</a>
             <a href="#waitlist" className="btn-primary"
               onClick={() => setMenuOpen(false)}
               style={{ marginTop: 16, justifyContent: "center" }}
