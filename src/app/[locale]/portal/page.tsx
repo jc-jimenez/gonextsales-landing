@@ -1,10 +1,7 @@
-import type { Metadata } from "next";
+"use client";
+
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Portal · GoNextSales",
-  description: "Accede a los sistemas GoNextSales OS y RCP.ai",
-};
 
 const PRODUCTS = [
   {
